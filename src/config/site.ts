@@ -21,6 +21,12 @@ export const site = {
     local: "024 349 0990",
     tel: "+233243490990",
   },
+  /** Second front-desk line for calls (owner, 2026-11-29). WhatsApp stays on the main number. */
+  phone2: {
+    display: "+233 55 845 6795",
+    local: "055 845 6795",
+    tel: "+233558456795",
+  },
   whatsapp: {
     number: "233243490990", // international format, no + or spaces
     greeting: "Hello Dot Anne Home Lodge, I would like to book a room.",

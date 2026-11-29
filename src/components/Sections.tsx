@@ -450,7 +450,7 @@ export function LocationBlock({ headingId = "location-title", heading = "Locatio
           </li>
           <li>
             <IconCheckCircle size={18} />
-            <span>Call the desk on {site.phone.local} at any hour and we will guide you or your driver in.</span>
+            <span>Call the desk on {site.phone.local} or {site.phone2.local} at any hour and we will guide you or your driver in.</span>
           </li>
         </ul>
 

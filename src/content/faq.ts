@@ -10,7 +10,7 @@ export type Faq = { q: string; a: string; home?: boolean; topic: "booking" | "st
 export const faqs: Faq[] = [
   {
     q: "Is the front desk open 24/7?",
-    a: `Yes. The front desk at Dot Anne Home Lodge is open 24 hours a day, 7 days a week. Arriving late at night or leaving before sunrise is no problem: call ${site.phone.display} on the way and someone will be ready for you.`,
+    a: `Yes. The front desk at Dot Anne Home Lodge is open 24 hours a day, 7 days a week. Arriving late at night or leaving before sunrise is no problem: call ${site.phone.display} or ${site.phone2.display} on the way and someone will be ready for you.`,
     home: true,
     topic: "stay",
   },
@@ -22,7 +22,7 @@ export const faqs: Faq[] = [
   },
   {
     q: "How do I find the lodge from Kpone Barrier?",
-    a: `The Golf Estate & Rasta Village Enclave sits just off BOST Road in the Kpone Barrier area of Tema. Search "Dot Anne Home Lodge" in Google Maps or enter the GPS address ${site.address.gps}, or call the front desk on ${site.phone.display} and we will guide you or your driver in.`,
+    a: `The Golf Estate & Rasta Village Enclave sits just off BOST Road in the Kpone Barrier area of Tema. Search "Dot Anne Home Lodge" in Google Maps or enter the GPS address ${site.address.gps}, or call the front desk on ${site.phone.display} or ${site.phone2.display} and we will guide you or your driver in.`,
     topic: "location",
   },
   {
@@ -72,7 +72,7 @@ export const faqs: Faq[] = [
   },
   {
     q: "Can I check in late at night?",
-    a: `Yes. Because the desk is staffed around the clock you can arrive at any hour. Let the lodge know your arrival time when you book, or call ${site.phone.display} on the way.`,
+    a: `Yes. Because the desk is staffed around the clock you can arrive at any hour. Let the lodge know your arrival time when you book, or call ${site.phone.display} or ${site.phone2.display} on the way.`,
     topic: "stay",
   },
   {

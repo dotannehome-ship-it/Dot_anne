@@ -48,9 +48,10 @@ export function lodgeNode() {
       name: a.label,
       value: true,
     })),
-    contactPoint: {
+    // One contact point per front-desk line.
+    contactPoint: [site.phone.tel, site.phone2.tel].map((telephone) => ({
       "@type": "ContactPoint",
-      telephone: site.phone.tel,
+      telephone,
       contactType: "reservations",
       areaServed: "GH",
       availableLanguage: ["English"],
@@ -60,7 +61,7 @@ export function lodgeNode() {
         opens: "00:00",
         closes: "23:59",
       },
-    },
+    })),
     potentialAction: {
       "@type": "ReserveAction",
       target: {

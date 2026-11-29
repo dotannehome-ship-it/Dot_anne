@@ -20,7 +20,7 @@ export default function ContactPage() {
         title={p.h1}
         crumbs={crumbs}
         photo={photos.roomDesk}
-        lede={`Fill in your dates and we will write the WhatsApp message for you, or call the front desk on ${site.phone.display}, day or night.`}
+        lede={`Fill in your dates and we will write the WhatsApp message for you, or call the front desk on ${site.phone.display} or ${site.phone2.display}, day or night.`}
       />
       <section className="section section--low" aria-label="Booking form">
         <div className="wrap">

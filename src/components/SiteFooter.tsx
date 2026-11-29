@@ -55,6 +55,11 @@ export function SiteFooter() {
                 </a>
               </li>
               <li>
+                <a href={`tel:${site.phone2.tel}`} className="tabular">
+                  Tel: {site.phone2.display}
+                </a>
+              </li>
+              <li>
                 <a href={whatsappLink()} target="_blank" rel="noopener">
                   WhatsApp: {site.phone.display}
                 </a>

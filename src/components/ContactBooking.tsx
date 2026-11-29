@@ -33,11 +33,20 @@ export function ContactBooking() {
             </a>
           </li>
           <li>
+            <a href={`tel:${site.phone2.tel}`}>
+              <IconPhone size={20} />
+              <div>
+                <strong className="tabular">{site.phone2.display}</strong>
+                <span>Second front desk line</span>
+              </div>
+            </a>
+          </li>
+          <li>
             <a href={whatsappLink()} target="_blank" rel="noopener">
               <IconChat size={20} />
               <div>
                 <strong>WhatsApp</strong>
-                <span>Same number, any time</span>
+                <span>{site.phone.local}, any time</span>
               </div>
             </a>
           </li>

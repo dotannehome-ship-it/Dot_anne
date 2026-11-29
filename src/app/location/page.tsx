@@ -38,7 +38,7 @@ export default function LocationPage() {
             <p>
               <strong>By taxi or ride-hailing.</strong> Set the destination to “Dot Anne Home Lodge” in the app, or give the driver the GPS address{" "}
               {site.address.gps}. If the driver is unsure in the enclave, call the desk on{" "}
-              {site.phone.display} and hand the phone over.
+              {site.phone.display} or {site.phone2.display} and hand the phone over.
             </p>
             <p>
               <strong>Driving yourself.</strong> Head for Kpone Barrier in Tema. The Golf Estate &amp; Rasta Village Enclave sits just

@@ -86,10 +86,15 @@ export function SiteHeader() {
         </nav>
 
         <div className="site-header__actions">
-          <a className="desk-call" href={`tel:${site.phone.tel}`}>
+          <div className="desk-call">
             <span className="label">Direct desk 24/7</span>
-            <strong>{site.phone.display}</strong>
-          </a>
+            <a href={`tel:${site.phone.tel}`}>
+              <strong>{site.phone.display}</strong>
+            </a>
+            <a href={`tel:${site.phone2.tel}`}>
+              <strong>{site.phone2.display}</strong>
+            </a>
+          </div>
           <BookButton className="btn btn--red btn--sm" icon={false}>
             Book Your Stay
           </BookButton>
@@ -128,6 +133,10 @@ export function SiteHeader() {
           <a className="btn btn--ghost-dark btn--lg" href={`tel:${site.phone.tel}`}>
             <IconPhone size={18} />
             Call {site.phone.display}
+          </a>
+          <a className="btn btn--ghost-dark btn--lg" href={`tel:${site.phone2.tel}`}>
+            <IconPhone size={18} />
+            Call {site.phone2.display}
           </a>
           <p className="mobile-menu__note">Front desk open 24 hours, every day.</p>
         </div>

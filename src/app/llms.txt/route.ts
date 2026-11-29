@@ -17,6 +17,7 @@ export function GET() {
 - ${site.ceo.title}: ${site.ceo.name}
 - Coordinates: ${site.geo.lat}, ${site.geo.lng}
 - Phone and WhatsApp: ${site.phone.display}
+- Second phone line: ${site.phone2.display}
 - Hours: ${site.hours.label}
 - Rating: ${site.rating.value}/5 from ${site.rating.count} Google reviews (${site.rating.asOf})
 - Amenities: ${confirmedAmenities.map((a) => a.label).join(", ")}

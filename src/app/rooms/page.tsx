@@ -81,7 +81,7 @@ export default function RoomsPage() {
                 </a>
               </div>
               <p style={{ marginTop: "1.5rem", color: "var(--ink-2)" }}>
-                Travelling as a group, staying longer, or need a different room? Call the desk on {site.phone.display} and the
+                Travelling as a group, staying longer, or need a different room? Call the desk on {site.phone.display} or {site.phone2.display} and the
                 lodge will tell you which rooms are free for your dates.
               </p>
             </div>
