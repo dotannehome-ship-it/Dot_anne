@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Hanken_Grotesk, Space_Grotesk } from "next/font/google";
+import localFont from "next/font/local";
 import { site } from "@/config/site";
 import { BookingProvider } from "@/components/Booking";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -9,16 +9,18 @@ import { Reveal } from "@/components/Reveal";
 import { MetaPixelNoscript, MetaPixelPageViews, metaPixelScript } from "@/components/MetaPixel";
 import "./globals.css";
 
-const head = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
+// Fonts are kept in the repo (latin, variable weight, SIL Open Font License) instead of
+// fetched from Google Fonts at build time, which broke the Vercel build.
+const head = localFont({
+  src: "./fonts/space-grotesk-latin.woff2",
+  weight: "500 700",
   display: "swap",
   variable: "--font-head",
 });
 
-const body = Hanken_Grotesk({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
+const body = localFont({
+  src: "./fonts/hanken-grotesk-latin.woff2",
+  weight: "400 700",
   display: "swap",
   variable: "--font-body",
 });
