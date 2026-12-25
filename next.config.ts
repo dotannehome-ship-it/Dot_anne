@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
       {
         source: "/:path*",
         has: [{ type: "host", value: "dot-anne.vercel.app" }],
-        destination: "https://www.dotannehome.com/:path*",
+        destination: "https://www.dotannehomes.com/:path*",
         permanent: true,
       },
     ];

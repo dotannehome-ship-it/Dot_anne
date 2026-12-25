@@ -2,6 +2,10 @@ import type { MetadataRoute } from "next";
 import { gallery, promoVideo, site } from "@/config/site";
 import { pages } from "@/config/seo";
 
+// Next.js writes video text into sitemap.xml as-is, so "&" and friends must be escaped or the XML breaks.
+const xml = (text: string) =>
+  text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+
 const priority: Record<string, number> = { "/": 1, "/rooms": 0.9, "/contact": 0.9, "/location": 0.8, "/gallery": 0.7, "/faq": 0.7, "/about": 0.6 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -17,9 +21,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       p.path === "/" || p.path === "/gallery"
         ? [
             {
-              title: promoVideo.title,
+              title: xml(promoVideo.title),
               thumbnail_loc: `${site.url}${promoVideo.poster}`,
-              description: promoVideo.description,
+              description: xml(promoVideo.description),
               content_loc: `${site.url}${promoVideo.src}`,
               duration: 54,
             },

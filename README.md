@@ -13,7 +13,7 @@ npm run build && npm start   # production
 
 Deploys as-is to Vercel, Netlify or any Node host. Set `NEXT_PUBLIC_SITE_URL` to the real domain
 if it ever changes, so canonical links, the sitemap and social previews point at it.
-The site lives at https://www.dotannehome.com (dotannehome.com redirects there). The old Vercel address,
+The site lives at https://www.dotannehomes.com (dotannehomes.com redirects there). The old Vercel address,
 https://dot-anne.vercel.app, permanently redirects to it. Every push to `main` redeploys it automatically.
 
 ## Edit business details

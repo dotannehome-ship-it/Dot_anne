@@ -12,8 +12,8 @@ export const site = {
   displayName: "Dot Anne Home Lodge",
   shortName: "Dot Anne Lodge",
   type: "Guest House / Bed & Breakfast",
-  // The lodge's own domain. dotannehome.com redirects to www, so www is the canonical address.
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.dotannehome.com").replace(/\/$/, ""),
+  // The lodge's own domain. dotannehomes.com redirects to www, so www is the canonical address.
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.dotannehomes.com").replace(/\/$/, ""),
   locale: "en_GH",
 
   phone: {
