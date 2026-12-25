@@ -432,6 +432,7 @@ a {
   font-size: 0.875rem;
   font-weight: 600;
   letter-spacing: 0.02em;
+  white-space: nowrap;
   text-decoration: none;
   transition:
     background-color 0.2s,
@@ -461,6 +462,8 @@ a {
 
 .desk-call {
   display: grid;
+  flex-shrink: 0;
+  white-space: nowrap;
   text-align: right;
   text-decoration: none;
   line-height: 1.2;
@@ -562,7 +565,7 @@ a {
   text-align: center;
 }
 
-@media (max-width: 1240px) {
+@media (max-width: 1160px) {
   .site-nav {
     display: none;
   }
@@ -704,6 +707,15 @@ main {
   padding-top: var(--s-sm);
 }
 
+/* Laptop-height windows: a tighter hero so the trust strip shows on the first screen */
+@media (min-width: 901px) and (max-height: 800px) {
+  .hero__body {
+    padding-block: 2.5rem;
+  }
+  .hero h1 {
+    font-size: clamp(2.25rem, 1.2rem + 2.2vw, 2.875rem);
+  }
+}
 
 .trust-bar {
   border-top: 1px solid var(--line-dark);
@@ -1128,6 +1140,7 @@ main {
 }
 
 .steps ol {
+  flex: 1; /* the steps share any spare height instead of leaving one empty block */
   display: grid;
   gap: var(--s-md);
   margin: var(--s-lg) 0;
@@ -1139,6 +1152,7 @@ main {
 .steps li {
   display: grid;
   grid-template-columns: 36px 1fr;
+  align-content: center;
   gap: var(--s-md);
   padding-bottom: var(--s-md);
   border-bottom: 1px solid var(--line-dark);
@@ -1280,7 +1294,15 @@ main {
   display: grid;
   grid-template-columns: 5fr 7fr;
   gap: var(--s-xl);
-  align-items: center;
+  align-items: start;
+}
+
+/* The rating stays beside the taller amenity list while it scrolls */
+@media (min-width: 961px) {
+  .rating-layout > :first-child {
+    position: sticky;
+    top: calc(var(--header-h) + var(--s-lg));
+  }
 }
 
 .rating-layout h2 {
@@ -1352,7 +1374,7 @@ main {
 
 @media (max-width: 960px) {
   .rating-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -2789,9 +2811,9 @@ main {
     ),
     linear-gradient(
       90deg,
-      rgb(24 14 14 / 0.62) 0%,
-      rgb(24 14 14 / 0.48) 38%,
-      rgb(24 14 14 / 0.18) 62%,
+      rgb(24 14 14 / 0.68) 0%,
+      rgb(24 14 14 / 0.58) 38%,
+      rgb(24 14 14 / 0.3) 62%,
       rgb(24 14 14 / 0) 82%
     ),
     linear-gradient(to top, rgb(24 14 14 / 0.4) 0%, rgb(24 14 14 / 0) 40%);
@@ -2839,6 +2861,36 @@ main {
 .page-hero p,
 .dark .crumbs {
   text-shadow: 0 2px 18px rgb(60 0 0 / 0.38), 0 1px 2px rgb(60 0 0 / 0.25);
+}
+
+/* Phones: keep the photo pause button clear of the location chip */
+@media (max-width: 640px) {
+  .hero__body {
+    padding-top: 4.25rem;
+  }
+}
+
+/* Long button labels wrap on phones instead of widening the page */
+@media (max-width: 480px) {
+  .btn-row .btn {
+    max-width: 100%;
+    white-space: normal;
+    text-wrap: balance;
+  }
+}
+
+/* Smallest phones: the headline, hero buttons and rating card must fit 320px */
+@media (max-width: 360px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero__ctas .btn {
+    width: 100%;
+    padding-inline: 0.75rem;
+  }
+  .score {
+    flex-wrap: wrap;
+  }
 }
 
 /* ---------- Logo (owner's lotus logo, 2026-11-02) ---------- */

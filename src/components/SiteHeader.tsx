@@ -8,12 +8,13 @@ import { site, whatsappLink } from "@/config/site";
 import { BookButton } from "./Booking";
 import { IconArrow, IconChat, IconClose, IconMenu, IconPhone } from "./Icons";
 
-export const navLinks = [
+// `short` is used in the desktop bar, where the full label would wrap; the phone menu shows the full label.
+export const navLinks: { href: string; label: string; short?: string }[] = [
   { href: "/", label: "Home" },
-  { href: "/rooms", label: "Rooms & Accommodation" },
+  { href: "/rooms", label: "Rooms & Accommodation", short: "Rooms" },
   { href: "/gallery", label: "Gallery" },
-  { href: "/about", label: "About Us" },
-  { href: "/location", label: "Location & Directions" },
+  { href: "/about", label: "About Us", short: "About" },
+  { href: "/location", label: "Location & Directions", short: "Location" },
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
 ];
@@ -78,7 +79,7 @@ export function SiteHeader() {
             {navLinks.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} aria-current={isActive(l.href) ? "page" : undefined}>
-                  {l.label}
+                  {l.short ?? l.label}
                 </Link>
               </li>
             ))}
